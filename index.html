@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black">
+
+    <div class="mx-auto">
+
+        <div class="flex gap-5 justify-center items-center mt-50">
+
+            <input id="inp1" placeholder="Enter your number"
+                class="w-[300px] h-[45px] bg-white rounded-[30px] text-center" type="number">
+
+            <button id="btn" class="w-[100px] h-[45px] bg-slate-500 rounded-full">
+                Send
+            </button>
+
+        </div>
+
+        <div class="flex justify-center items-center">
+
+            <div class="w-105 h-50 bg-slate-500 mt-10 rounded-[30px]">
+
+                <div class="flex justify-between items-center p-15">
+
+                    <button id="minus" class="w-[60px] h-[60px] text-[50px] text-white rounded-xl">
+                        -
+                    </button>
+
+                    <h1 id="number" class="text-center text-[50px] text-white">
+                        0
+                    </h1>
+
+                    <button id="plus" class="w-[60px] h-[60px] text-[50px] text-white rounded-xl">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center gap-[30px] pt-5">
+
+            <h1 class="text-white text-[50px]">
+                Select color
+            </h1>
+
+            <input id="color" type="color">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
